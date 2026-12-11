@@ -8,14 +8,14 @@
 
 <br/>
 
-[![Android](https://img.shields.io/badge/Android-8.0%2B%20至%20Android%2016-07C160?style=for-the-badge&logo=android&logoColor=white)](./releases/ElderVideoHelper-v1.2.0.apk)
-[![Version](https://img.shields.io/badge/最新版本-v1.2.0%20正式版-1677FF?style=for-the-badge)](./releases/ElderVideoHelper-v1.2.0.apk)
+[![Android](https://img.shields.io/badge/Android-8.0%2B%20至%20Android%2016-07C160?style=for-the-badge&logo=android&logoColor=white)](./releases/ElderVideoHelper-v1.2.3.apk)
+[![Version](https://img.shields.io/badge/最新版本-v1.2.3%20正式版-1677FF?style=for-the-badge)](./releases/ElderVideoHelper-v1.2.3.apk)
 [![Offline](https://img.shields.io/badge/纯离线单机-0联网%20·%200隐私上传-059B4C?style=for-the-badge)](#安全与隐私承诺)
-[![Size](https://img.shields.io/badge/安装包体积-仅%202.04%20MB-FF8F00?style=for-the-badge)](./releases/ElderVideoHelper-v1.2.0.apk)
+[![Size](https://img.shields.io/badge/安装包体积-仅%202.05%20MB-FF8F00?style=for-the-badge)](./releases/ElderVideoHelper-v1.2.3.apk)
 
 <br/>
 
-### 👉 [⬇️ 立即下载安装（v1.2.0 · 7 天免费体验版 · 2.04 MB）](https://github.com/simplekingking/elder-video-helper/raw/main/releases/ElderVideoHelper-v1.2.0.apk)
+### 👉 [⬇️ 立即下载安装（v1.2.3 · 7 天免费体验版 · 2.05 MB）](https://github.com/simplekingking/elder-video-helper/raw/main/releases/ElderVideoHelper-v1.2.3.apk)
 
 **💬 两种省心方案任选：添加管理员获取永久激活码 ｜ 定制“装好调好直寄到家”适老成品机**
 **联系管理员微信：`hajimibenduo`**
@@ -82,7 +82,7 @@
 
 ## 🚀 3 分钟给父母配好（零门槛教程）
 
-1. **下载安装**：点击页面顶部下载链接获取 [`ElderVideoHelper-v1.2.0.apk`](https://github.com/simplekingking/elder-video-helper/raw/main/releases/ElderVideoHelper-v1.2.0.apk)（仅 2.04 MB，支持 Android 8.0 ~ Android 16 手机与平板）。
+1. **下载安装**：点击页面顶部下载链接获取 [`ElderVideoHelper-v1.2.3.apk`](https://github.com/simplekingking/elder-video-helper/raw/main/releases/ElderVideoHelper-v1.2.3.apk)（仅 2.05 MB，支持 Android 8.0 ~ Android 16 手机与平板）。
 2. **阅读同意协议**：首次打开需由您与长辈本人共同阅读并同意《用户服务协议与隐私免责声明》（**请务必充分告知并征得长辈本人知情同意**）。
 3. **点亮 4 项权限绿灯**：跟着首页大按钮依次开启 **通知读取权限**、**无障碍辅助权限**、**后台省电白名单** 与 **悬浮窗权限**，首页大卡片变绿即开始守护！
 4. **放行防杀保活**：点击首页「二、防杀保活一键直达」，为本软件与主流视频通讯软件打开 **自启动、锁屏显示、后台弹出界面**，并建议给老人专用机取消复杂锁屏密码，避免锁屏密码遮挡来电画面。
